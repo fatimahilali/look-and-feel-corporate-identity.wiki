@@ -155,28 +155,41 @@ De volgende CSS-variabelen worden gebruikt in de stijlen van de RedPers-website.
 
 ```css
 :root {
+    /* Kleuren */
     --primary-color: #000000;           /* Primaire kleur voor koppen en belangrijke tekst */
-    --secondary-color: #747474;         /* Secundaire kleur voor subtekst en minder belangrijke elementen */
+    --secondary-color: #747474;         /* Secundaire kleur voor subtekst en ondersteunende elementen */
     --accent-color: #E85340;            /* Accentkleur voor knoppen, links en interactieve elementen */
-    --background-light: #F7F7F5;        /* Lichte achtergrondkleur voor de homepagina */
-    --background-white: #FFFFFF;        /* Neutrale achtergrondkleur voor de contactpagina */
-    
-    --primary-font: "Roboto", sans-serif;        /* Primaire lettertype voor gewone tekst */
-    --headline-font: "Tiempos Headline", serif;  /* Lettertype voor koppen */
-    --text-font: "Inter", sans-serif;            /* Alternatief lettertype voor kleinere teksten */
+    --background-home: #F7F7F5;         /* Achtergrondkleur voor de homepagina */
+    --background-contact: #FFFFFF;      /* Achtergrondkleur voor de contactpagina */
+    --background-footer: #000000;       /* Achtergrondkleur voor de footer */
+    --footer-text-color: #FFFFFF;       /* Tekstkleur voor de footer */
 
-    /* Specifieke fontgroottes */
-    --h1-size: 38px;
-    --h2-home-size: 28px;                /* H2 op homepagina */
-    --h2-contact-size: 28px;             /* H2 op contactpagina */
-    --h3-size: 32px;
-    --h4-size: 20px;
-    --p-home-size: 19px;                 /* Paragraaf op homepagina */
-    --p-contact-size: 20px;              /* Paragraaf op contactpagina */
-    --footer-item-size: 13px;
-    --footer-legal-size: 14px;
-    --news-category-size: 20px;
-    --link-category-size: 13px;
+    /* Lettertypes */
+    --primary-font: "Roboto", sans-serif;            /* Voor paragrafen en reguliere tekst */
+    --headline-font: "Tiempos Headline", serif;      /* Voor hoofd- en subkoppen */
+    --alt-font: "Inter", sans-serif;                 /* Voor kleine teksten, zoals in de footer */
+
+    /* Fontgroottes per Element en Pagina */
+    /* Homepagina */
+    --home-h1-size: 38px;                /* H1 voor de homepagina */
+    --home-h2-size: 28px;                /* H2 voor de homepagina */
+    --home-p-size: 19px;                 /* Paragraaf op de homepagina */
+    --home-news-category-size: 20px;     /* Nieuws categorieën tekst op de homepagina */
+    --home-link-more-categories-size: 13px; /* Link naar Meer Categorieën op de homepagina */
+
+    /* Contactpagina */
+    --contact-h2-size: 28px;             /* H2 voor de contactpagina */
+    --contact-p-size: 20px;              /* Paragraaf op de contactpagina */
+    --contact-h4-size: 20px;             /* H4 voor de contactpagina */
+    --contact-email-link-size: 19px;     /* Linkgrootte voor e-mailadres op de contactpagina */
+
+    /* Footer */
+    --footer-item-size: 13px;            /* Footer lijst items */
+    --footer-legal-size: 14px;           /* Voorbehoud tekst zoals privacystatement in de footer */
+
+    /* Specifieke teksten en knoppen */
+    --donate-button-font-size: 15px;     /* Lettergrootte voor de 'doneren' knop */
+    --link-font-size: 19px;              /* Algemene linkgrootte */
 }
 
 
