@@ -1,8 +1,7 @@
 # Inleiding
 ***
 
-
-Deze documentatie beschrijft de housestyle van de RedPers-website. Het bevat kleuren, lettertypes en opmaak voor de homepagina, contactpagina en footer. De richtlijnen zorgen voor een herkenbare en consistente uitstraling van de website
+Deze documentatie beschrijft de huisstijl van de RedPers-website, die is geanalyseerd via inspectie van de bestaande website. De documentatie bevat de gebruikte kleuren, lettertypen en opmaak voor de homepagina, contactpagina en footer. Deze richtlijnen zorgen voor een consistente en herkenbare uitstraling van de website, die is afgeleid van de daadwerkelijke website-instellingen.
 
 Hieronder een overzicht van de gebruikte kleuren en hun toepassing op de website.
 
@@ -13,6 +12,9 @@ Hieronder een overzicht van de gebruikte kleuren en hun toepassing op de website
 
 
 ## Kleurgebruik:
+De kleuren zijn overgenomen uit de bestaande RedPers-website en worden als volgt toegepast:
+
+
 
 ### Primaire Kleur:
 * Hex: #000000
@@ -44,6 +46,7 @@ Hieronder een overzicht van de gebruikte kleuren en hun toepassing op de website
 
 
 ## Typografie
+De gebruikte lettertypen zijn geïnspireerd door de bestaande website en zijn als volgt overgenomen:
 
 ### Lettertypes:
 1. Primaire Tekst:
@@ -65,6 +68,9 @@ Hieronder een overzicht van de gebruikte kleuren en hun toepassing op de website
 
 
 ## Fontgrootten
+De fontgroottes zijn overgenomen van de geïnspecteerde website en zijn als volgt ingesteld:
+
+
 
 | Element                     | Fontgrootte | Lettertype                | Kleur                   |
 |-----------------------------|-------------|----------------------------|-------------------------|
@@ -106,6 +112,7 @@ Responsive:
 
 
 ## Paginastructuur en Stijlen
+De opmaak van de website is gebaseerd op de bestaande RedPers-website.
 
 ### Homepagina:
 * Achtergrondkleur: #F7F7F5
@@ -132,7 +139,6 @@ Responsive:
 * Link (a href) van het e-mailadres:
 * Kleur: #EB5340
 * Font: 19px Tiempos Text, sans-serif
-* ## Voorbeeld van de Hoofdkop (h2)
 
 
 # Footer
@@ -160,11 +166,7 @@ Responsive:
 
 # Interactieve Elementen
 
-### Knoppen:
-Knoppen gebruiken de accentkleur #E85340 als achtergrond. Bij hover wordt deze kleur iets donkerder om visuele feedback te geven.
-
-### Links:
-Alle links zijn standaard in de accentkleur en worden onderlijnd bij hover voor een subtiel interactie-effect.
+De knoppen en links zijn gebaseerd op de RedPers-website, waarbij knoppen de accentkleur (#E85340) gebruiken en bij hover iets donkerder worden. Links worden ook onderlijnd bij hover.
 
 
 
@@ -189,16 +191,20 @@ Buttons gebruiken de accentkleur (#E85340) voor de achtergrond. Bij hover wordt 
 
 ```css
 .accent-button {
-    background-color: var(--email-link-color);
-    color: #FFFFFF;
-    padding: 0.5rem 1rem;
+    background-color: var(--email-link-color); 
+    color: var(--footer-text-color); 
+    padding: var(--padding-button); 
     border: none;
-    border-radius: 4px;
     cursor: pointer;
 }
 
 .accent-button:hover {
-    background-color: #D14636; /* Darker shade for hover */
+    background-color: var(--link-hover-color); /* Gebruik de hover-kleur van de link variabele */
+}
+
+
+.accent-button:hover {
+    background-color: #D14636; 
 }
 ```
 
@@ -268,117 +274,216 @@ Links zijn standaard in de accentkleur (#E85340) en worden onderlijnd bij hover.
 De volgende CSS-variabelen worden gebruikt in de stijlen van de RedPers-website. Deze variabelen zorgen voor consistentie in de toepassing van kleuren en typografie:
 
 ```css
+/* Algemene variabelen */
 :root {
     /* Kleuren */
-    --primary-color: #000000;           /* Primaire kleur voor koppen en belangrijke tekst */
-    --secondary-color: #747474;         /* Secundaire kleur voor subtekst en ondersteunende elementen */
-    --email-link-color: #E85340;        /* Specifieke kleur voor e-mail links */
-    --background-home: #F7F7F5;         /* Achtergrondkleur voor de homepagina */
-    --background-contact: #FFFFFF;      /* Achtergrondkleur voor de contactpagina */
-    --background-footer: #000000;       /* Achtergrondkleur voor de footer */
-    --footer-text-color: #FFFFFF;       /* Tekstkleur voor de footer */
-    --tertiary-text-color: #7A7A7A;     /* Kleur voor de schrijver van het artikel */
+    --primary-color: #000000;                    /* Primaire kleur voor koppen en belangrijke tekst */
+    --secondary-color: #747474;                  /* Secundaire kleur voor subtekst en ondersteunende elementen */
+    --email-link-color: #E85340;                 /* Specifieke kleur voor e-mail links */
+    
+    /* Kleuren voor knoppen en links */
+    --button-background-color: var(--primary-color);  /* Achtergrondkleur van knoppen */
+    --button-hover-background: #333333;               /* Achtergrondkleur voor knoppen bij hover */
+    --button-hover-color: #FFFFFF;                    /* Tekstkleur voor knoppen bij hover */
+    --button-focus-background: #4a4a4a;               /* Achtergrondkleur voor knoppen bij focus */
+    --button-focus-color: #FFFFFF;                    /* Tekstkleur voor knoppen bij focus */
+    --button-active-background: #000000;              /* Achtergrondkleur voor knoppen bij actieve status */
+    --button-active-color: #FFFFFF;                   /* Tekstkleur voor knoppen bij actieve status */
+    --link-hover-color: var(--email-link-color);      /* Hover-kleur voor links */
+    --link-focus-color: #E85340;                      /* Focus-kleur voor links */
+    --link-active-color: #d94136;                     /* Actieve kleur voor links */
+    --footer-background-color: #000000;               /* Footer achtergrondkleur */
+    --footer-text-color: #FFFFFF;                     /* Tekstkleur in de footer */
 
+    /* Schaduwinstellingen */
+    --button-box-shadow: 0 0.4px 0.8px rgba(0, 0, 0, 0.2); /* Schaduw bij hover */
+    --button-focus-box-shadow: 0 0 0.5px rgba(0, 0, 0, 0.3); /* Schaduw bij focus */
+    --button-active-box-shadow: inset 0 0.2px 0.4px rgba(0, 0, 0, 0.2); /* Ingesloten schaduw bij actieve status */
+
+    /* Randstijlen bij interactie */
+    --button-border-hover: 0.125rem solid var(--link-hover-color); /* Randkleur voor knoppen bij hover */
+    --button-border-focus: 0.125rem solid var(--button-focus-color); /* Randkleur voor knoppen bij focus */
+    --button-border-active: 0.125rem solid var(--button-active-background); /* Randkleur voor knoppen bij actieve status */
+    
     /* Lettertypes */
-    --primary-font: "Roboto", sans-serif;            /* Voor paragrafen en reguliere tekst */
-    --headline-font: "Tiempos Headline", serif;      /* Voor hoofd- en subkoppen */
-    --alt-font: "Inter", sans-serif;                 /* Voor kleine teksten, zoals in de footer */
+    --primary-font: "Roboto", sans-serif;        /* Lettertype voor paragrafen en reguliere tekst */
+    --headline-font: "Tiempos Headline", serif;  /* Lettertype voor hoofd- en subkoppen */
+    --alt-font: "Inter", sans-serif;             /* Lettertype voor kleine teksten zoals in de footer */
 
-    /* Fontgroottes per Element en Pagina */
-    /* Homepagina */
-    --home-h1-size: 40px;                /* H1 voor de hoofdkop op de homepagina */
-    --home-h2-size: 38px;                /* H2 voor de donatie sectie op de homepagina */
-    --home-h3-size: 32px;                /* H3 voor de sectie "Ook Gestemd Door" */
-    --home-p-size: 19px;                 /* Paragraaf op de homepagina */
-    --home-donate-button-size: 15px;     /* Tekstgrootte voor de donatieknop */
-    --home-author-size: 12px;            /* Tekstgrootte voor de auteur/schrijver */
-    --home-news-category-size: 20px;     /* Nieuws categorieën tekst op de homepagina */
-    --home-link-more-categories-size: 13px; /* Link naar Meer Categorieën op de homepagina */
+    /* Fontgroottes */
+    --base-font-size: 16px;                      /* Basis lettergrootte voor de tekst */
+    --heading-font-size: 32px;                   /* H1 fontgrootte */
+    --subheading-font-size: 24px;                /* H2 fontgrootte */
+    --body-font-size: 18px;                      /* Paragraaf fontgrootte */
 
-    /* Motto en Navigatie */
-    --motto-font-size: 13px;             /* Lettergrootte voor motto tekst */
-    --navbar-button-font-size: 13px;     /* Lettergrootte voor navbar knoppen */
-    --navbar-primary-color: #FFFFFF;     /* Kleur voor eerste navbar knoppen */
-    --navbar-secondary-color: #000000;   /* Kleur voor tweede navbar knoppen */
+    /* Afmetingen van elementen */
+    --image-width: 100%;                          /* Breedte van afbeeldingen */
+    --image-height: 300px;                        /* Responsieve hoogte voor afbeeldingen */
+    --logo-width: 100%;                           /* Breedte van logo voor responsive weergave */
+    --logo-height: 150px;                         /* Responsieve hoogte van logo */
+    
+    /* Padding en marges */
+    --padding-title: 15px;                       /* Padding voor titels in artikelen */
+    --padding-footer-section: 10px;              /* Padding voor footer secties */
+    --padding-menu-item: 2px 40px;               /* Padding voor menu-items in de navigatiebalk */
+    --padding-button: 4px 15px;                  /* Padding voor knoppen zoals categorieën */
+    --menu-button-padding: 8px;                  /* Algemene padding voor menu knoppen */
+    
+    /* Margins */
+    --margin-section-top: 20px;                  /* Margin aan de bovenkant van secties */
+    --margin-section-bottom: 20px;               /* Margin aan de onderkant van secties */
+    --margin-title-bottom: 10px;                 /* Margin onder titels voor spatiëring */
+    --margin-footer-top: 30px;                   /* Margin boven de footer-sectie */
 
-    /* Icon List (Nieuwsbrief en Zoeken) */
-    --icon-list-font-size: 13px;         /* Lettergrootte voor icon list tekst */
-    --icon-list-color: #000000;          /* Kleur voor icon list tekst */
+    /* Donatie button */
+    --button-hover-background: #333333;               /* Achtergrondkleur voor knoppen bij hover */
+    --button-hover-color: #FFFFFF;                    /* Tekstkleur voor knoppen bij hover */
+    --button-focus-background: #4a4a4a;               /* Achtergrondkleur voor knoppen bij focus */
+    --button-focus-color: #FFFFFF;                    /* Tekstkleur voor knoppen bij focus */
+    --button-active-background: #000000;              /* Achtergrondkleur voor knoppen bij actieve status */
+    --button-active-color: #FFFFFF;                   /* Tekstkleur voor knoppen bij actieve status */
+    --link-hover-color: var(--email-link-color);      /* Hover-kleur voor links, gebruikmakend van accentkleur */
+    --link-focus-color: #E85340;                      /* Focus-kleur voor links */
+    --link-active-color: #d94136;                     /* Actieve kleur voor links */
 
-    /* Contactpagina */
-    --contact-h2-size: 28px;             /* H2 voor de contactpagina */
-    --contact-p-size: 20px;              /* Paragraaf op de contactpagina */
-    --contact-h4-size: 20px;             /* H4 voor de contactpagina */
-    --contact-email-link-size: 19px;     /* Linkgrootte voor e-mailadres op de contactpagina */
+    /* Schaduwinstellingen voor knoppen bij interactie */
+    --button-hover-box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);   /* Schaduw bij hover */
+    --button-focus-box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.3);   /* Schaduw bij focus */
+    --button-active-box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.2); /* Ingesloten schaduw bij actieve status */
 
-    /* Footer op de Homepagina */
-    --home-footer-item-size: 13px;            /* Footer lijst items */
-    --home-footer-legal-size: 14px;           /* Voorbehoud tekst zoals privacystatement in de footer */
+    /* Randstijlen bij interactie */
+    --button-border-hover: 2px solid var(--link-hover-color); /* Randkleur voor knoppen bij hover */
+    --button-border-focus: 2px solid var(--button-focus-color); /* Randkleur voor knoppen bij focus */
+    --button-border-active: 2px solid var(--button-active-background); /* Randkleur voor knoppen bij actieve status */
+}
 
-    /* Footer op de Contactpagina */
-    --contact-footer-h4-size: 13px;           /* Lettergrootte voor H4 in footer */
-    --contact-footer-span-size: 14px;         /* Lettergrootte voor span icon lijst tekst */
-    --contact-footer-button-size: 13px;       /* Lettergrootte voor a button tekst */
-    --contact-footer-text-color: #FFFFFF;     /* Tekstkleur voor footer op contactpagina */
+/* Homepagina-specifieke variabelen */
+.home {
+    --background-color: #F7F7F5;                          /* Achtergrondkleur voor de homepagina */
+    --h1-size: 40px;                                        /* H1 grootte */
+    --h2-size: 38px;                                        /* H2 grootte */
+    --h3-size: 32px;                                        /* H3 grootte */
+    --p-size: 19px;                                         /* Paragraaf grootte */
+    --footer-background-color: var(--footer-background-color); /* Footer achtergrondkleur */
+    --footer-text-color: var(--footer-text-color);          /* Tekstkleur in de footer */
+    --author-text-size: 12px;                               /* Tekstgrootte voor auteur/schrijver */
+    --news-category-size: 20px;                             /* Nieuws categorieën tekst */
+    --link-more-categories-size: 13px;                      /* Link naar Meer Categorieën */
+}
+
+/* Contactpagina-specifieke variabelen */
+.contact {
+    --background-color: #FFFFFF;                             /* Achtergrondkleur voor contactpagina */
+    --h2-size: 28px;                                         /* H2 grootte */
+    --p-size: 20px;                                          /* Paragraaf grootte */
+    --footer-background-color: var(--footer-background-color); /* Footer achtergrondkleur */
+    --footer-text-color: var(--footer-text-color);           /* Tekstkleur in de footer */
+}
+
+/* SVG Logo's */
+--dpg-media-logo: url("https://redpers.nl/wp-content/uploads/2024/03/dpg-media.svg"); /* DPG Media logo */
+--veronica-logo: url("https://redpers.nl/wp-content/uploads/2024/03/vereniging-veronica-3.svg"); /* Veronica logo */
+
+/* PNG Logo */
+--redpers-logo: url("https://redpers.nl/wp-content/uploads/2023/05/RedPers_Logo_Cmyk_Black.png"); /* RedPers logo */
+
+/* Knop met icoon (SVG als base64) */
+--button-icon: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zZyIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDk2MCA5NjAiIHdpZHRoPSIyNCI+CjwhLS0gTW9kaWZpZWRiYWNrIGNoYW5uZWwgZGVzY3JpcHRpb24gLS0+CjxwYXRoIGQ9Ik01MTcuOTM2LTczLjM1Nzg5Ni0zOC42Mjg2LTM1LjkwMi03MC42MjYzLTExOC45OTMtODMuNjk2LTY3LjM4NTktMzYyLjQ0NTYtMzcuMzM4NDA3MDEgMDguMTczMi0zNi44MTctMCAzNC45ODI1IHMyLTc1LjE3Mi01OC4zODEyMzkwMTQ4MDA1ODkiLz48L3N2Zz4="); /* Knop icoon SVG als base64 */
 }
 
 
 
+***
 
 
-responsive
-
-:root {
+De juiste eenheden voor responsiviteit:root {
     /* Kleuren */
-    --primary-color: #000000;           /* Primaire kleur voor koppen en belangrijke tekst */
-    --secondary-color: #747474;         /* Secundaire kleur voor subtekst en ondersteunende elementen */
-    --email-link-color: #E85340;        /* Specifieke kleur voor e-mail links */
-    --background-home: #F7F7F5;         /* Achtergrondkleur voor de homepagina */
-    --background-contact: #FFFFFF;      /* Achtergrondkleur voor de contactpagina */
-    --background-footer: #000000;       /* Achtergrondkleur voor de footer */
-    --footer-text-color: #FFFFFF;       /* Tekstkleur voor de footer */
-    --tertiary-text-color: #7A7A7A;     /* Kleur voor de schrijver van het artikel */
+    --primary-color: #000000;                    /* Primaire kleur voor koppen en belangrijke tekst */
+    --secondary-color: #747474;                  /* Secundaire kleur voor subtekst en ondersteunende elementen */
+    --email-link-color: #E85340;                 /* Specifieke kleur voor e-mail links */
+    
+    /* Kleuren voor knoppen en links */
+    --button-background-color: var(--primary-color);  /* Achtergrondkleur van knoppen */
+    --button-hover-background: #333333;               /* Achtergrondkleur voor knoppen bij hover */
+    --button-hover-color: #FFFFFF;                    /* Tekstkleur voor knoppen bij hover */
+    --button-focus-background: #4a4a4a;               /* Achtergrondkleur voor knoppen bij focus */
+    --button-focus-color: #FFFFFF;                    /* Tekstkleur voor knoppen bij focus */
+    --button-active-background: #000000;              /* Achtergrondkleur voor knoppen bij actieve status */
+    --button-active-color: #FFFFFF;                   /* Tekstkleur voor knoppen bij actieve status */
+    --link-hover-color: var(--email-link-color);      /* Hover-kleur voor links */
+    --link-focus-color: #E85340;                      /* Focus-kleur voor links */
+    --link-active-color: #d94136;                     /* Actieve kleur voor links */
+    --footer-background-color: #000000;               /* Footer achtergrondkleur */
+    --footer-text-color: #FFFFFF;                     /* Tekstkleur in de footer */
 
+    /* Schaduwinstellingen */
+    --button-box-shadow: 0 0.4vw 0.8vw rgba(0, 0, 0, 0.2); /* Schaduw bij hover */
+    --button-focus-box-shadow: 0 0 0.5vw rgba(0, 0, 0, 0.3); /* Schaduw bij focus */
+    --button-active-box-shadow: inset 0 0.2vw 0.4vw rgba(0, 0, 0, 0.2); /* Ingesloten schaduw bij actieve status */
+
+    /* Randstijlen bij interactie */
+    --button-border-hover: 0.125rem solid var(--link-hover-color); /* Randkleur voor knoppen bij hover */
+    --button-border-focus: 0.125rem solid var(--button-focus-color); /* Randkleur voor knoppen bij focus */
+    --button-border-active: 0.125rem solid var(--button-active-background); /* Randkleur voor knoppen bij actieve status */
+    
     /* Lettertypes */
-    --primary-font: "Roboto", sans-serif;            /* Voor paragrafen en reguliere tekst */
-    --headline-font: "Tiempos Headline", serif;      /* Voor hoofd- en subkoppen */
-    --alt-font: "Inter", sans-serif;                 /* Voor kleine teksten, zoals in de footer */
+    --primary-font: "Roboto", sans-serif;        /* Lettertype voor paragrafen en reguliere tekst */
+    --headline-font: "Tiempos Headline", serif;  /* Lettertype voor hoofd- en subkoppen */
+    --alt-font: "Inter", sans-serif;             /* Lettertype voor kleine teksten zoals in de footer */
 
-    /* Fontgroottes per Element en Pagina */
-    /* Homepagina */
-    --home-h1-size: clamp(2.5rem, 2.8vw + 1rem, 2.5rem);               /* ~40px */
-    --home-h2-size: clamp(2.375rem, 2.5vw + 1rem, 2.375rem);           /* ~38px */
-    --home-h3-size: clamp(2rem, 2vw + 1rem, 2rem);                     /* ~32px */
-    --home-p-size: clamp(1.1875rem, 1.1vw + 0.5rem, 1.1875rem);        /* ~19px */
-    --home-donate-button-size: clamp(0.9375rem, 1vw, 0.9375rem);       /* ~15px */
-    --home-author-size: clamp(0.75rem, 0.9vw, 0.75rem);                /* ~12px */
-    --home-news-category-size: clamp(1.25rem, 1.5vw, 1.25rem);         /* ~20px */
-    --home-link-more-categories-size: clamp(0.8125rem, 1vw, 0.8125rem); /* ~13px */
+    /* Fontgroottes */
+    --base-font-size: 1rem;                      /* Basis lettergrootte voor de tekst */
+    --heading-font-size: clamp(1.5rem, 2vw + 1rem, 2rem); /* H1 fontgrootte die responsive is */
+    --subheading-font-size: clamp(1.25rem, 1.5vw + 1rem, 1.5rem); /* H2 fontgrootte die responsive is */
+    --body-font-size: clamp(1rem, 1.2vw, 1.25rem); /* Paragraaf fontgrootte die responsive is */
 
-    /* Motto en Navigatie */
-    --motto-font-size: clamp(0.8125rem, 1vw, 0.8125rem);               /* ~13px */
-    --navbar-button-font-size: clamp(0.8125rem, 1vw, 0.8125rem);       /* ~13px */
-    --navbar-primary-color: #FFFFFF;                                   /* Kleur voor eerste navbar knoppen */
-    --navbar-secondary-color: #000000;                                 /* Kleur voor tweede navbar knoppen */
+    /* Afmetingen van elementen */
+    --image-width: 100%;                                  /* Breedte van afbeeldingen */
+    --image-height: clamp(20%, 25vw, 35%);                /* Responsieve hoogte voor afbeeldingen */
+    --logo-width: 100%;                                   /* Breedte van logo voor responsive weergave */
+    --logo-height: clamp(15%, 30vw, 24%);                 /* Responsieve hoogte van logo */
+    
+    /* Responsieve padding en marges */
+    --padding-title: clamp(1rem, 2vw, 1.5rem);           /* Responsieve padding voor titels in artikelen */
+    --padding-footer-section: clamp(0.5rem, 1vw, 1rem);  /* Responsieve padding voor footer secties */
+    --padding-menu-item: clamp(0.125rem, 0.5vw, 0.25rem) clamp(1rem, 3vw, 2rem); /* Responsieve padding voor menu-items */
+    --padding-button: clamp(0.25rem, 1vw, 0.5rem) clamp(0.75rem, 2vw, 1rem); /* Responsieve padding voor knoppen */
 
-    /* Icon List (Nieuwsbrief en Zoeken) */
-    --icon-list-font-size: clamp(0.8125rem, 1vw, 0.8125rem);           /* ~13px */
-    --icon-list-color: #000000;                                        /* Kleur voor icon list tekst */
-
-    /* Contactpagina */
-    --contact-h2-size: clamp(1.75rem, 2vw + 0.75rem, 1.75rem);         /* ~28px */
-    --contact-p-size: clamp(1.25rem, 1.2vw + 0.75rem, 1.25rem);        /* ~20px */
-    --contact-h4-size: clamp(1.25rem, 1.2vw + 0.75rem, 1.25rem);       /* ~20px */
-    --contact-email-link-size: clamp(1.1875rem, 1.2vw, 1.1875rem);     /* ~19px */
-
-    /* Footer op de Homepagina */
-    --home-footer-item-size: clamp(0.8125rem, 1vw, 0.8125rem);         /* ~13px */
-    --home-footer-legal-size: clamp(0.875rem, 1vw, 0.875rem);          /* ~14px */
-
-    /* Footer op de Contactpagina */
-    --contact-footer-h4-size: clamp(0.8125rem, 1vw, 0.8125rem);        /* ~13px */
-    --contact-footer-span-size: clamp(0.875rem, 1vw, 0.875rem);        /* ~14px */
-    --contact-footer-button-size: clamp(0.8125rem, 1vw, 0.8125rem);    /* ~13px */
-    --contact-footer-text-color: #FFFFFF;                              /* Tekstkleur voor footer op contactpagina */
+    --margin-section-top: clamp(1rem, 2vw, 2rem);        /* Responsieve margin aan de bovenkant van secties */
+    --margin-section-bottom: clamp(1rem, 2vw, 2rem);     /* Responsieve margin aan de onderkant van secties */
+    --margin-title-bottom: clamp(0.5rem, 1vw, 1rem);     /* Responsieve margin onder titels */
+    --margin-footer-top: clamp(1.5rem, 3vw, 2.5rem);     /* Responsieve margin boven de footer */
 }
 
+.home {
+    --background-color: #F7F7F5;                          /* Achtergrondkleur voor de homepagina */
+    --h1-size: var(--heading-font-size);                   /* H1 grootte */
+    --h2-size: var(--subheading-font-size);                /* H2 grootte */
+    --h3-size: clamp(2rem, 2vw + 1rem, 2rem);              /* ~32px */
+    --p-size: var(--body-font-size);                       /* Paragraaf grootte */
+    --footer-background-color: var(--footer-background-color); /* Footer achtergrondkleur */
+    --footer-text-color: var(--footer-text-color);        /* Tekstkleur in de footer */
+    --author-text-size: clamp(0.75rem, 0.9vw, 0.75rem);   /* ~12px */
+    --news-category-size: clamp(1.25rem, 1.5vw, 1.25rem);  /* ~20px */
+    --link-more-categories-size: clamp(0.8125rem, 1vw, 0.8125rem); /* ~13px */
+}
+
+.contact {
+    --background-color: #FFFFFF;                         /* Achtergrondkleur voor contactpagina */
+    --h2-size: var(--subheading-font-size);               /* H2 grootte */
+    --p-size: var(--body-font-size);                      /* Paragraaf grootte */
+    --footer-background-color: var(--footer-background-color); /* Footer achtergrondkleur */
+    --footer-text-color: var(--footer-text-color);        /* Tekstkleur in de footer */
+}
+
+
+   /* SVG Logo's */
+    --dpg-media-logo: url("https://redpers.nl/wp-content/uploads/2024/03/dpg-media.svg"); /* DPG Media logo */
+    --veronica-logo: url("https://redpers.nl/wp-content/uploads/2024/03/vereniging-veronica-3.svg"); /* Veronica logo */
+
+    /* PNG Logo */
+    --redpers-logo: url("https://redpers.nl/wp-content/uploads/2023/05/RedPers_Logo_Cmyk_Black.png"); /* RedPers logo */
+    
+    /* Knop met icoon (SVG als base64) */
+    --button-icon: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zZyIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDk2MCA5NjAiIHdpZHRoPSIyNCI+CjwhLS0gTW9kaWZpZWRiYWNrIGNoYW5uZWwgZGVzY3JpcHRpb24gLS0+CjxwYXRoIGQ9Ik01MTcuOTM2LTczLjM1Nzg5Ni0zOC42Mjg2LTM1LjkwMi03MC42MjYzLTExOC45OTMtODMuNjk2LTY3LjM4NTktMzYyLjQ0NTYtMzcuMzM4NDA3MDEgMDguMTczMi0zNi44MTctMCAzNC45ODI1IHMyLTc1LjE3Mi01OC4zODEyMzkwMTQ4MDA1ODkiLz48L3N2Zz4="); /* Knop icoon SVG als base64 */
+}
