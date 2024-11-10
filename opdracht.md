@@ -396,7 +396,9 @@ De volgende CSS-variabelen worden gebruikt in de stijlen van de RedPers-website.
 ***
 
 
-De juiste eenheden voor responsiviteit:root {
+De juiste eenheden voor responsiviteit
+
+:root {
     /* Kleuren */
     --primary-color: #000000;                    /* Primaire kleur voor koppen en belangrijke tekst */
     --secondary-color: #747474;                  /* Secundaire kleur voor subtekst en ondersteunende elementen */
