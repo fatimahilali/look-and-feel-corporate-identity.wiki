@@ -172,13 +172,15 @@ De knoppen en links zijn gebaseerd op de RedPers-website, waarbij knoppen de acc
 
 ***
 
-
-| <img src="https://github.com/user-attachments/assets/555d07e0-770a-4ba5-a38c-343e907337fe" width="300px"> | <img src="https://github.com/user-attachments/assets/749341ae-1123-4d71-bdb1-530c7abc7a5e" width="350px"> | <img src="https://github.com/user-attachments/assets/d971cbe8-bb57-4bfd-a58f-6494b4134c9c" width="300px"> |
+| <img src="https://github.com/user-attachments/assets/555d07e0-770a-4ba5-a38c-343e907337fe" width="350px"> | <img src="https://github.com/user-attachments/assets/749341ae-1123-4d71-bdb1-530c7abc7a5e" width="350px"> | <img src="https://github.com/user-attachments/assets/d971cbe8-bb57-4bfd-a58f-6494b4134c9c" width="350px"> |
 |---|---|---|
-| <img src="https://github.com/user-attachments/assets/083c608b-ee0c-42fe-a804-4376e74fabfd" width="300px"> | <img src="https://github.com/user-attachments/assets/88055473-dab5-460b-b8f9-882e5b342e3c" width="350px"> | <img src="https://github.com/user-attachments/assets/afef816b-7416-40c0-b419-576d9081dd12" width="300px"> |
-| <img src="https://github.com/user-attachments/assets/da06b270-132c-4093-9ea5-fd02432709cd" width="300px"> | <img src="https://github.com/user-attachments/assets/f24d5a3a-92ec-43ce-862e-a81e3a9d91b4" width="350px"> | <img src="https://github.com/user-attachments/assets/1520ca50-ccbd-475f-922f-43de89e7a0a6" width="300px"> |
-| <img src="https://github.com/user-attachments/assets/a2f8c0e5-e6b9-43ac-bfc6-c1eb91e2f39a" width="300px"> | <img src="https://github.com/user-attachments/assets/c34fd8f9-3fc5-4fe3-99c3-9cd6aa8c69fe" width="350px"> | <img src="https://github.com/user-attachments/assets/04224b55-c0ee-4ed4-b1c0-3d6379a3b38a" width="300px"> |
-| <img src="https://github.com/user-attachments/assets/b9ea224e-2ce8-4781-a000-f8c7f4ede22b" width="300px"> | <img src="https://github.com/user-attachments/assets/d0db1059-710e-43c7-b5cc-9deb0b4e7b92" width="350px"> | <img src="https://github.com/user-attachments/assets/a8c75abb-a15a-49f3-957f-b64012f4ddc7" width="300px"> |
+| <img src="https://github.com/user-attachments/assets/083c608b-ee0c-42fe-a804-4376e74fabfd" width="350px"> | <img src="https://github.com/user-attachments/assets/88055473-dab5-460b-b8f9-882e5b342e3c" width="350px"> | <img src="https://github.com/user-attachments/assets/afef816b-7416-40c0-b419-576d9081dd12" width="350px"> |
+| <img src="https://github.com/user-attachments/assets/da06b270-132c-4093-9ea5-fd02432709cd" width="350px"> | <img src="https://github.com/user-attachments/assets/f24d5a3a-92ec-43ce-862e-a81e3a9d91b4" width="350px"> | <img src="https://github.com/user-attachments/assets/1520ca50-ccbd-475f-922f-43de89e7a0a6" width="350px"> |
+| <img src="https://github.com/user-attachments/assets/a2f8c0e5-e6b9-43ac-bfc6-c1eb91e2f39a" width="350px"> | <img src="https://github.com/user-attachments/assets/c34fd8f9-3fc5-4fe3-99c3-9cd6aa8c69fe" width="350px"> | <img src="https://github.com/user-attachments/assets/04224b55-c0ee-4ed4-b1c0-3d6379a3b38a" width="350px"> |
+| <img src="https://github.com/user-attachments/assets/b9ea224e-2ce8-4781-a000-f8c7f4ede22b" width="350px"> | <img src="https://github.com/user-attachments/assets/d0db1059-710e-43c7-b5cc-9deb0b4e7b92" width="350px"> | <img src="https://github.com/user-attachments/assets/a8c75abb-a15a-49f3-957f-b64012f4ddc7" width="350px"> |
+ | <img src="https://github.com/user-attachments/assets/745d01bd-d8f9-4256-8f79-5069c6b868be" width="350px"> | <img src="https://github.com/user-attachments/assets/f2d7f604-b52c-4c67-8077-37b5ad242e48" width="350px"> |
+| <img src="https://github.com/user-attachments/assets/c8c449b5-0822-4a41-a86b-70e701826fee" width="350px"> | <img src="https://github.com/user-attachments/assets/14719899-844c-476f-9596-ca32abda1979" width="350px"> | <img src="https://github.com/user-attachments/assets/b971b961-89c3-4f95-a9cc-c4acbeefb7db" width="350px"> |
+
 
 
 ***
